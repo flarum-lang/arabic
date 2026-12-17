@@ -4,6 +4,21 @@
 
 core:
   admin:
+    advanced:
+      fontawesome:
+        source_cdn: CDN
+      maintenance:
+        bisect_modal:
+          yes_button: نعم
+      sessions:
+        enabled: ممكّن
+        units:
+          days: أيام
+          hours: ساعات
+          minutes: دقائق
+          seconds: ثوانٍ
+          weeks: أسابيع
+          years: سنوات
     appearance:
       colored_header_label: 'ترويسة ملونة'
       colors_heading: الألوان
