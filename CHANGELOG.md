@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+2.0.2 (2026-12-25)
+------------------
+
+**General changes**:
+
+* Updated Flarum core translations (9 added).
+
+
+All changes: [2.0.1...2.0.2](https://github.com/flarum-lang/arabic/compare/2.0.1...2.0.2).
+
+
 2.0.1 (2026-11-23)
 ------------------
 
